@@ -1,8 +1,8 @@
-# srFRCm
+# sFSCm
 
 MATLAB implementation of the single-acquisition sFRC/sFSC resolution-estimation framework.
 
-**Note: this repository is still in heavy development.** If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/srFRCm/issues).
+**Note: this repository is still in heavy development.** If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/sFSCm/issues).
 
 ## Publication
 
@@ -12,7 +12,7 @@ This repository accompanies the manuscript:
 
 Final bibliographic information and DOI will be added after publication.
 
-**Other implementations:** [Fiji/ImageJ / srFRCj](https://github.com/SR-Wiki/srFRCj) · [Python / srFRCpy](https://github.com/SR-Wiki/srFRCpy)
+**Other implementations:** [Fiji/ImageJ / sFSCj](https://github.com/SR-Wiki/sFSCj) · [Python / sFSCpy](https://github.com/SR-Wiki/sFSCpy)
 
 [Introduction](#introduction) · [Installation](#installation) · [Demo scripts](#demo-scripts) · [Basic parameters](#basic-parameters) · [Version](#version) · [Resources](#resources) · [License](#license)
 
@@ -48,8 +48,8 @@ Some optional srFRC/helper routines also use parallel or GPU functionality; **Pa
 Clone or download the repository and add the top-level source, utility and demo folders to the MATLAB path:
 
 ```matlab
-git clone https://github.com/SR-Wiki/srFRCm.git
-root='path/to/srFRCm';
+git clone https://github.com/SR-Wiki/sFSCm.git
+root='path/to/sFSCm';
 addpath(fullfile(root,'src')); addpath(fullfile(root,'src/Utils')); addpath(fullfile(root,'src/fSNR'));
 ```
 
@@ -67,7 +67,7 @@ contains exactly three runnable examples: `sFRC_demo.m`, `sFSC_demo.m` and
 ## Demo scripts
 
 Download and extract the **example_data.zip** asset from
-[srFRCj Releases](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip) into the project-root
+[sFSCj Releases](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip) into the project-root
 `example_data/`, alongside `src/` and `demos/`. Edit the explicit path and pixel size in each
 demo if your files differ. 
 
@@ -124,14 +124,14 @@ Advanced controls for **sFRC**, **sFSC/DRI**, and **srFRC** are documented separ
 ## Resources
 
 - [Advanced parameters](docs/advancedParameters.md)
-- [Fiji/ImageJ implementation — srFRCj](https://github.com/SR-Wiki/srFRCj)
-- [Python implementation — srFRCpy](https://github.com/SR-Wiki/srFRCpy)
-- [srFRCJ Wiki](https://github.com/SR-Wiki/srFRCj/wiki/)
+- [Fiji/ImageJ implementation — sFSCj](https://github.com/SR-Wiki/sFSCj)
+- [Python implementation — sFSCpy](https://github.com/SR-Wiki/sFSCpy)
+- [sFSCj Wiki](https://github.com/SR-Wiki/sFSCj/wiki/)
 - [Related rolling-FRC publication](https://doi.org/10.1038/s41377-023-01321-0)
 
 ## License
 
-## Open source [srFRC](https://github.com/SR-Wiki/srFRCm)
+## Open source [sFSC](https://github.com/SR-Wiki/sFSCm)
 This software and corresponding methods can only be used for **non-commercial** use, and they are under Open Data Commons Open Database License v1.0.
 
 
